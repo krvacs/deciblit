@@ -19,7 +19,7 @@ DECIBLIT aims to provide a simple and understandable way of monitoring noise in 
 ## Hardware Components
 
 | Component | Purpose |
-| --- | --- |
+| -------- | -------- |
 | Arduino Uno R3 | Main Controller |
 | GY-MAX4466 | Detects surrounding sound |
 | 16x2 I2C | Displays noise readings and status |

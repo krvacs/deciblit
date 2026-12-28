@@ -18,7 +18,7 @@ DECIBLIT aims to provide a simple and understandable way of monitoring noise in 
 
 ## Hardware Components
 
-**Component**                      **Purpose**
+Component                            Purpose
 Arduino Uno R3                       Main Controller
 GY-MAX4466                           Microphone Module Detects surrounding Sound
 16x2 I2C                             LCD Displays noise readings and status

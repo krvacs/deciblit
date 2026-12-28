@@ -21,18 +21,12 @@ DECIBLIT aims to provide a simple and understandable way of monitoring noise in 
 | Component | Purpose |
 | --- | --- |
 | Arduino Uno R3 | Main Controller |
-| GY-MAX4466 | Main Controller |
-
-
-
-Component                            Purpose
-                   
-                         
-16x2 I2C                         
-Green LED                        
-Red LED                            
-Yellow LED                         
-330-ohm Resistors                 
-Active Buzzer / 12V                 
-MOSFET Driver Module                 
-12V DC Power                         
+| GY-MAX4466 | Detects surrounding sound |
+| 16x2 I2C | Displays noise readings and status |
+| Green LED | Indicates quiet conditions |
+| Red LED | Indicates moderate noise |
+| Yellow LED | Indicates excessive noise |
+| 330-ohm Resistors | Limits LED current |
+| Active Buzzer / 12V | Provides audible warning |
+| MOSFET Driver Module | Controls the external 12V siren |
+| 12V DC Power | Powers the external siren|

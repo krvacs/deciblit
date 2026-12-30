@@ -1,0 +1,20 @@
+
+#define BUZZER 11
+
+void setup() {
+  pinMode(BUZZER, OUTPUT);
+  digitalWrite(BUZZER, LOW);
+
+  Serial.begin(115200);
+  Serial.println("DECIBLIT - BUZZER TEST");
+}
+
+void loop() {
+  Serial.println("BUZZER ON");
+  digitalWrite(BUZZER, HIGH);
+  delay(1000);
+
+  Serial.println("BUZZER OFF");
+  digitalWrite(BUZZER, LOW);
+  delay(2000);
+}
